@@ -1,0 +1,1 @@
+SFACD is a convex decomposition library which attempts to preserve surface detail on basic meshes.
